@@ -48,13 +48,17 @@ Manage or toggle the plugin under **Customizations / Plugins** in Antigravity (`
 
 See [docs/smoke-probe.md](docs/smoke-probe.md) for the 8-prompt manual smoke probe, checklist, and decision/kill criteria across models and surfaces.
 
+## Credits
+
+This project was inspired by [amElnagdy/claude-arabic-bidi](https://github.com/amElnagdy/claude-arabic-bidi) by Ahmed Nagdy (`amElnagdy`), which solves mixed Arabic/English BiDi readability in Claude Code. `antigravity-arabic-bidi` brings that goal to Google Antigravity using native plugin rules and Arabic-first structural phrasing.
+
 ---
 
 ## النسخة العربية
 
 إضافة أصلية خفيفة لبيئة `Antigravity` تحسن قراءة النصوص المختلطة بين العربية والإنجليزية ومحاذاة الاتجاه من اليمين إلى اليسار باستخدام **صياغة تبدأ بالعربية** بدون أي محارف `Unicode` مخفية.
 
-استُلهمت فكرة هذه الإضافة من مشروع `amElnagdy/claude-arabic-bidi`، لكنها مصممة لتناسب نموذج الإضافات الرسمي في `Antigravity`.
+استُلهمت فكرة هذه الإضافة من مشروع [amElnagdy/claude-arabic-bidi](https://github.com/amElnagdy/claude-arabic-bidi)، لكنها مصممة لتناسب نموذج الإضافات الرسمي في `Antigravity`.
 
 ### المشكلة
 
@@ -93,3 +97,7 @@ ln -s /path/to/antigravity-arabic-bidi ~/.gemini/config/plugins/antigravity-arab
 - يخرج عن النطاق مربع إدخال المستخدم وإعادة عرض الردود المكررة وأي غلاف خارجي لسطر أوامر `agy`.
 
 راجع ملف [docs/smoke-probe.md](docs/smoke-probe.md) لتنفيذ الاختبار اليدوي المكون من 8 مطالبات ومعايير القرار.
+
+### شكر وإلهام
+
+استُلهمت هذه الإضافة من مشروع [amElnagdy/claude-arabic-bidi](https://github.com/amElnagdy/claude-arabic-bidi) للمطور أحمد نجدي (`amElnagdy`)، الذي قدّم الحل الأصلي لمشكلة قراءة النصوص المختلطة بين العربية والإنجليزية في `Claude Code`. تنقل إضافة `antigravity-arabic-bidi` الفكرة نفسها إلى `Google Antigravity` باستخدام قواعد الإضافات الأصلية والصياغة العربية أولًا.
