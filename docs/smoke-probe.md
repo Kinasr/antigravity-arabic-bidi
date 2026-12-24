@@ -90,7 +90,9 @@ Record results per model and surface:
 ### Recorded Verification
 
 - **Date:** `2026-12-24`
-- **Surface:** Antigravity App (desktop webview chat canvas; `agy` CLI not yet recorded)
+- **Surfaces:**
+  - **Antigravity App** (desktop webview chat canvas) — visual RTL alignment verified.
+  - **Antigravity CLI (`agy -p`)** — non-interactive smoke test (`اشرح وظيفة .env و init() و src/app.ts في 3 نقاط مختصرة بالعربي`) returned 3/3 Arabic-first bullets with inline backticks and `CLEAN: zero invisible BiDi chars` (visual RTL rendering inside a terminal still depends on the user's terminal emulator).
 - **Models verified:** Gemini (Helium, Neon) and Claude (Sonnet)
 - **Observed renderer behavior:**
   - `<li>` bullet markers (`•`) and `<ol>` numbers move to the **right** on Arabic-first items.
