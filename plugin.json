@@ -1,0 +1,14 @@
+{
+  "name": "antigravity-arabic-bidi",
+  "displayName": "Arabic BiDi",
+  "version": "0.1.0",
+  "description": "Improves mixed Arabic and English readability and RTL alignment in Antigravity using clean Arabic-first structural phrasing without invisible Unicode characters.",
+  "author": {
+    "name": "kinasr"
+  },
+  "suggestedPrompts": [
+    "اشرح لي الفرق بين ملف .env وملف .env.local في مشاريع Next.js",
+    "راجع رسالة الخطأ دي واشرح سببها وخطوات الحل بالعربي",
+    "لخص بنية المشروع وأهم الملفات فيه في نقاط منظمة بالعربي"
+  ]
+}
