@@ -1,7 +1,7 @@
 {
   "name": "antigravity-arabic-bidi",
   "displayName": "Arabic BiDi",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Improves mixed Arabic and English readability and RTL alignment in Antigravity using clean Arabic-first structural phrasing without invisible Unicode characters.",
   "logo": "assets/logo.svg",
   "author": {
