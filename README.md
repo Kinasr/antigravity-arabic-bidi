@@ -24,19 +24,33 @@ Why Arabic-first instead of invisible marks?
 - Zero tofu (`□`) glyphs or line-width breakage in `agy` CLI terminals.
 - No hook script runtime, latency, or cross-platform PATH fragility.
 
-## Installation (Global User Plugin)
+## Installation
 
-Copy or symlink the repository root into Antigravity's global plugins directory:
+### Option 1 — Paste a prompt into Antigravity (Easiest)
 
-```bash
-# Symlink (for local development)
-ln -s /path/to/antigravity-arabic-bidi ~/.gemini/config/plugins/antigravity-arabic-bidi
+Click the Copy button on the prompt below and paste it into any Antigravity chat:
 
-# Or copy
-cp -R /path/to/antigravity-arabic-bidi ~/.gemini/config/plugins/antigravity-arabic-bidi
+```text
+Install the Antigravity plugin from https://github.com/Kinasr/antigravity-arabic-bidi globally for me. Run `agy plugin install https://github.com/Kinasr/antigravity-arabic-bidi` first; if the `agy` CLI isn't available, clone the repository into `~/.gemini/config/plugins/antigravity-arabic-bidi`. Confirm that the plugin is installed and enabled.
 ```
 
-Manage or toggle the plugin under **Customizations / Plugins** in Antigravity (`Arabic BiDi`). It is enabled by default with no extra setup or hooks.
+### Option 2 — One-command CLI (`agy`)
+
+```bash
+agy plugin install https://github.com/Kinasr/antigravity-arabic-bidi
+```
+
+Manage the plugin with `agy plugin list`, `agy plugin disable antigravity-arabic-bidi`, `agy plugin uninstall antigravity-arabic-bidi`, or under **Customizations / Plugins** in Antigravity (`Arabic BiDi`).
+
+### Option 3 — Manual install / local development
+
+```bash
+# Direct clone into global plugins
+git clone https://github.com/Kinasr/antigravity-arabic-bidi.git ~/.gemini/config/plugins/antigravity-arabic-bidi
+
+# Or symlink from a local checkout (for development)
+ln -s /path/to/antigravity-arabic-bidi ~/.gemini/config/plugins/antigravity-arabic-bidi
+```
 
 ## v1 Scope & Non-Goals
 
@@ -80,15 +94,33 @@ This project was inspired by [amElnagdy/claude-arabic-bidi](https://github.com/a
 - تتجنب ظهور مربعات غريبة (`□`) أو أخطاء حساب العرض في طرفية `agy`.
 - تعمل بدون أي سكريبتات `hooks` أو اعتماديات إضافية أو تأخير في الاستجابة.
 
-### التثبيت العام
+### التثبيت
 
-انسخ مجلد المشروع أو اربطه برابط رمزي داخل مجلد الإضافات العام:
+#### الطريقة الأولى — انسخ هذا البرومبت والصقه مباشرة لوكيل `Antigravity` (الأسهل)
 
-```bash
-ln -s /path/to/antigravity-arabic-bidi ~/.gemini/config/plugins/antigravity-arabic-bidi
+اضغط زر النسخ في الصندوق التالي والصق الرسالة داخل أي محادثة في `Antigravity`:
+
+```text
+ثبّت لي إضافة Antigravity من الرابط https://github.com/Kinasr/antigravity-arabic-bidi بشكل عام على جهازي. نفّذ الأمر `agy plugin install https://github.com/Kinasr/antigravity-arabic-bidi` أولًا، وإذا لم يكن `agy` متاحًا فانسخ المستودع داخل `~/.gemini/config/plugins/antigravity-arabic-bidi` وتأكد أن الإضافة مفعّلة وجاهزة للعمل.
 ```
 
-يمكنك تفعيل الإضافة أو إيقافها لاحقًا من صفحة **Customizations / Plugins** باسم `Arabic BiDi`.
+#### الطريقة الثانية — التثبيت بأمر واحد عبر `agy`
+
+```bash
+agy plugin install https://github.com/Kinasr/antigravity-arabic-bidi
+```
+
+يمكنك إدارة الإضافة باستخدام الأوامر `agy plugin list` و`agy plugin disable antigravity-arabic-bidi` و`agy plugin uninstall antigravity-arabic-bidi`، أو من صفحة **Customizations / Plugins** باسم `Arabic BiDi`.
+
+#### الطريقة الثالثة — التثبيت اليدوي أو للتطوير المحلي
+
+```bash
+# نسخ المستودع مباشرة داخل مجلد الإضافات العام
+git clone https://github.com/Kinasr/antigravity-arabic-bidi.git ~/.gemini/config/plugins/antigravity-arabic-bidi
+
+# أو ربط نسخة محلية برابط رمزي للتطوير
+ln -s /path/to/antigravity-arabic-bidi ~/.gemini/config/plugins/antigravity-arabic-bidi
+```
 
 ### نطاق النسخة الأولى
 

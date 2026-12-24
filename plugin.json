@@ -6,6 +6,8 @@
   "author": {
     "name": "kinasr"
   },
+  "homepage": "https://github.com/Kinasr/antigravity-arabic-bidi",
+  "repository": "https://github.com/Kinasr/antigravity-arabic-bidi",
   "suggestedPrompts": [
     "اشرح لي الفرق بين ملف .env وملف .env.local في مشاريع Next.js",
     "راجع رسالة الخطأ دي واشرح سببها وخطوات الحل بالعربي",
