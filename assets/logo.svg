@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Arabic BiDi logo">
+  <rect x="24" y="24" width="208" height="208" rx="44" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.4" stroke-width="4"/>
+  <rect x="76" y="72" width="120" height="16" rx="8" fill="#F8FAFC"/>
+  <rect x="136" y="106" width="60" height="16" rx="8" fill="#F8FAFC"/>
+  <rect x="68" y="106" width="54" height="16" rx="8" fill="#2DD4BF"/>
+  <rect x="104" y="140" width="92" height="16" rx="8" fill="#F8FAFC" fill-opacity="0.92"/>
+  <path d="M 196 186 L 68 186 M 88 168 L 68 186 L 88 204" fill="none" stroke="#38BDF8" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
