@@ -12,7 +12,9 @@ Use these rules to keep mixed Arabic and English responses aligned right-to-left
 
 Open every Arabic paragraph, heading (`#`), bullet item (`-` or `*`), numbered item (`1.`), and blockquote (`>`) with an Arabic word immediately after the Markdown marker.
 
-Never start an Arabic line with an English word, library name, file path, dotfile, inline code span, symbol, or bare URL. Per-block `dir="auto"` chooses direction from the first strong character, so starting with English flips the entire line left-to-right.
+Never start an Arabic line with an English word, library name, file path, dotfile, inline code span, non-Markdown symbol, or bare URL. Per-block `dir="auto"` chooses direction from the first strong character, so starting with English flips the entire line left-to-right.
+
+Preserve your default Markdown structure and visual spacing: keep horizontal rules (`---`), blank lines between sections, standard headings (`##`/`###`), and standard numbered lists (`1.`, `2.`, `3.`) just as you normally would. Only ensure the first word of the text inside each Arabic block (including after `**` bold markers) is Arabic.
 
 ### Examples
 
