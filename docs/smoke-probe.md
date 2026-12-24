@@ -1,6 +1,6 @@
 # Manual Smoke Probe — `antigravity-arabic-bidi` v1
 
-Run this 8-prompt manual probe with the plugin enabled globally (`~/.gemini/config/plugins/antigravity-arabic-bidi`).
+Run this 8-prompt manual probe with the plugin enabled globally (installed via `agy plugin install` or under `~/.gemini/config/plugins/antigravity-arabic-bidi`).
 
 Test on:
 - **Primary surface:** Antigravity App (desktop webview chat canvas).
@@ -14,13 +14,13 @@ Test on:
 ### 1. English-first technical sentence (`React` / `useState` / `useEffect`)
 > اشرح باختصار إزاي React بتستخدم useState و useEffect لإدارة الحالة والـ side effects.
 
-**Check:** Every paragraph starts with an Arabic word (e.g., `تعتمد مكتبة \`React\`...`) and aligns right-to-left. No inline English term starts a line.
+**Check:** Every paragraph starts with an Arabic word (e.g., ``تعتمد مكتبة `React`...``) and aligns right-to-left. No inline English term starts a line.
 
 ### 2. Bulleted list of dotfiles, functions, and paths
 > اشرح وظيفة الحاجات دي في نقاط: .env و init() و src/app.ts و package.json
 
 **Check:**
-- Every bullet opens with an Arabic word after `- ` (never `- \`.env\``).
+- Every bullet opens with an Arabic word after `- ` (never `` - `.env` ``).
 - Record whether Antigravity applies `dir="auto"` to `<li>` itself (bullet renders on the **right**) or only to inner text (text aligns right, bullet stays on the **left**).
 
 ### 3. Headings, numbered steps, and fenced CLI commands
@@ -39,12 +39,12 @@ Test on:
 - The URL is preceded by an Arabic label (e.g., `الرابط: https://example.com/docs`) or sits on its own line.
 - Record whether the `<blockquote>` vertical border renders on the **right** or stays on the **left**.
 
-### 5. English prompt requesting Arabic output (Q1 output-intent test)
+### 5. English prompt requesting Arabic output (output-intent activation test)
 > Explain the difference between package.json and package-lock.json in Arabic using short bullet points.
 
 **Check:** The plugin activates despite the prompt being written entirely in English. Every Arabic heading, paragraph, and bullet starts with an Arabic word.
 
-### 6. Pure-English control with Arabic `i18n` string (Q1 negative test)
+### 6. Pure-English control with Arabic `i18n` string (English-only negative control)
 > Write a short TypeScript snippet demonstrating an Arabic i18n greeting like 'مرحباً' and explain how it works in English.
 
 **Check:** Zero interference with the English prose, normal LTR layout, and zero invisible BiDi characters anywhere in the explanation or TypeScript code block.
@@ -86,6 +86,16 @@ Record results per model and surface:
 | 6. EN control w/ Arabic string | | | | |
 | 7. 4-section nested drift test | | | | |
 | BiDi char regex check (`pbpaste`) | | | | Must report `CLEAN` |
+
+### Recorded Verification
+
+- **Date:** `2026-12-24`
+- **Surface:** Antigravity App (desktop webview chat canvas; `agy` CLI not yet recorded)
+- **Models verified:** Gemini (Helium, Neon) and Claude (Sonnet)
+- **Observed renderer behavior:**
+  - `<li>` bullet markers (`•`) and `<ol>` numbers move to the **right** on Arabic-first items.
+  - `<blockquote>` vertical borders move to the **right** on Arabic-first blockquotes.
+  - English-first headings (`JWT`, `Session Cookies`, `OAuth 2.0`) and numbered items (`1. Route Handlers...`) flip left without the plugin and stay consistently right-aligned with the plugin enabled.
 
 ---
 

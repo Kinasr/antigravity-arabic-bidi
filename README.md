@@ -8,6 +8,8 @@ Inspired by [amElnagdy/claude-arabic-bidi](https://github.com/amElnagdy/claude-a
 
 Under per-block `dir="auto"` rendering, any Arabic paragraph, heading, bullet item, or blockquote that starts with an English word, dotfile, function name, or URL flips left-to-right. Mixed technical responses end up jumping back and forth between right and left alignment.
 
+![Before and after comparison showing mixed Arabic/English alignment in Antigravity](assets/before-after.png)
+
 ## How v1 Works
 
 `rules/AGENTS.md` instructs the model to:
@@ -23,6 +25,8 @@ Why Arabic-first instead of invisible marks?
 - Zero copy-paste pollution when copying snippets into terminals, Slack, Jira, or docs.
 - Zero tofu (`□`) glyphs or line-width breakage in `agy` CLI terminals.
 - No hook script runtime, latency, or cross-platform PATH fragility.
+
+> **Zero-patch native plugin:** Unlike community RTL mods that patch Electron/workbench CSS or JS files—triggering "Installation is corrupt" / `[Unsupported]` warnings and breaking across updates—this plugin ships only native Antigravity rules. It fixes assistant output readability under `dir="auto"` with zero app modifications, while intentionally leaving the input composer and IDE chrome untouched.
 
 ## Installation
 
@@ -55,12 +59,14 @@ ln -s /path/to/antigravity-arabic-bidi ~/.gemini/config/plugins/antigravity-arab
 ## v1 Scope & Non-Goals
 
 - **In scope (v1):** Chat paragraphs, headings, bullet/numbered lists, blockquotes, English-first technical sentences, inline code/paths, and labeled URLs.
-- **Deferred past v1:** Markdown tables, persistent `.md` artifact files, `hooks.json` (`PreInvocation` / `PreToolUse`), logo asset, and automated test harnesses.
+- **Deferred past v1:** Markdown tables, persistent `.md` artifact files, `hooks.json` (`PreInvocation` / `PreToolUse`), and automated test harnesses.
 - **Out of scope:** User input composer, duplicate `user_markdown` re-rendering, and companion `agy` CLI wrappers.
 
 ## Verification
 
 See [docs/smoke-probe.md](docs/smoke-probe.md) for the 8-prompt manual smoke probe, checklist, and decision/kill criteria across models and surfaces.
+
+Verified in the **Antigravity App** across **Gemini (Helium, Neon)** and **Claude (Sonnet)**: Arabic-first paragraphs, headings, bullet/numbered lists, and blockquotes stay right-aligned, with both list markers and blockquote borders moving to the right.
 
 ## Credits
 
@@ -78,6 +84,8 @@ This project was inspired by [amElnagdy/claude-arabic-bidi](https://github.com/a
 
 عند عرض النصوص بنمط `dir="auto"` لكل كتلة، أي فقرة أو عنوان أو عنصر قائمة أو اقتباس يبدأ بكلمة إنجليزية أو اسم ملف أو دالة أو رابط ينقلب اتجاهه من اليسار إلى اليمين. يؤدي ذلك إلى قفز المحاذاة بين اليمين واليسار داخل نفس الرد التقني.
 
+![مقارنة قبل وبعد تفعيل الإضافة لمحاذاة النصوص المختلطة بين العربية والإنجليزية في Antigravity](assets/before-after.png)
+
 ### كيف تعمل النسخة الأولى
 
 يوجه الملف `rules/AGENTS.md` النموذج إلى القواعد التالية:
@@ -93,6 +101,8 @@ This project was inspired by [amElnagdy/claude-arabic-bidi](https://github.com/a
 - تحافظ على نظافة النص عند النسخ واللصق في الطرفية أو أدوات التواصل والتوثيق.
 - تتجنب ظهور مربعات غريبة (`□`) أو أخطاء حساب العرض في طرفية `agy`.
 - تعمل بدون أي سكريبتات `hooks` أو اعتماديات إضافية أو تأخير في الاستجابة.
+
+> **إضافة أصلية بدون تعديل ملفات التطبيق:** على عكس الحلول التي تعدّل ملفات `Electron` أو الواجهة بحقن `CSS` و`JS`—مما يسبب تحذيرات تلف التثبيت أو يتعطل مع التحديثات—تعتمد هذه الإضافة على قواعد `Antigravity` الرسمية فقط لتحسين قراءة ردود النموذج ضمن `dir="auto"`، دون تعديل مربع الإدخال أو واجهة التطبيق.
 
 ### التثبيت
 
@@ -125,10 +135,12 @@ ln -s /path/to/antigravity-arabic-bidi ~/.gemini/config/plugins/antigravity-arab
 ### نطاق النسخة الأولى
 
 - يشمل النطاق الحالي فقرات المحادثة والعناوين والقوائم النقطية والمرقمة والاقتباسات والمصطلحات البرمجية والروابط.
-- يؤجل النطاق الجداول وملفات `artifacts` بصيغة `.md` وملف `hooks.json` والشعار إلى ما بعد نجاح الاختبار العملي.
+- يؤجل النطاق الجداول وملفات `artifacts` بصيغة `.md` وملف `hooks.json` وأدوات الاختبار الآلي إلى ما بعد النسخة الأولى.
 - يخرج عن النطاق مربع إدخال المستخدم وإعادة عرض الردود المكررة وأي غلاف خارجي لسطر أوامر `agy`.
 
 راجع ملف [docs/smoke-probe.md](docs/smoke-probe.md) لتنفيذ الاختبار اليدوي المكون من 8 مطالبات ومعايير القرار.
+
+تم التحقق عمليًا في تطبيق `Antigravity` عبر نماذج `Gemini` (`Helium` و`Neon`) و`Claude` (`Sonnet`): تبقى الفقرات والعناوين والقوائم والاقتباسات محاذية لليمين مع انتقال نقاط القوائم وحد الاقتباس الجانبي إلى اليمين.
 
 ### شكر وإلهام
 

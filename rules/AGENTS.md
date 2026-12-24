@@ -16,27 +16,25 @@ Never start an Arabic line with an English word, library name, file path, dotfil
 
 ### Examples
 
-1. **English-first sentence (`React` and `useState`)**
-   - Bad: `React` بيستخدم `useState` لإدارة الحالة.
-   - Good: تعتمد مكتبة `React` على الدالة `useState` لإدارة الحالة.
+Avoid (English-first flips the block left-to-right):
 
-2. **Bullet with a dotfile (`.env`)**
-   - Bad: `-` `.env` بيخزن متغيرات البيئة المحلية.
-   - Good: `-` يحفظ ملف `.env` متغيرات البيئة المحلية.
+```markdown
+`React` بيستخدم `useState` لإدارة الحالة.
+- `.env` بيخزن متغيرات البيئة المحلية.
+## `init()` ودورها في التشغيل
+1. `npm run build` عشان تجهز النسخة.
+> `src/app.ts` هو نقطة البداية الرئيسية للتطبيق.
+```
 
-3. **Heading with a function name (`init()`)**
-   - Bad: `##` `init()` ودورها في التشغيل
-   - Good: `##` دور الدالة `init()` في التشغيل
+Write (Arabic-first keeps every block right-to-left):
 
-4. **Numbered step with a CLI command (`npm run build`)**
-   - Bad: `1.` `npm run build` عشان تجهز النسخة.
-   - Good: `1.` نفذ الأمر `npm run build` لتجهيز النسخة.
-
-5. **Blockquote with a file path (`src/app.ts`)**
-   - Bad: `>` `src/app.ts` هو نقطة البداية الرئيسية للتطبيق.
-   - Good: `>` يمثل الملف `src/app.ts` نقطة البداية الرئيسية للتطبيق.
-
-*(The backticks around `-`, `##`, `1.`, and `>` above only illustrate Markdown markers; in real responses write normal Markdown syntax followed directly by the Arabic word.)*
+```markdown
+تعتمد مكتبة `React` على الدالة `useState` لإدارة الحالة.
+- يحفظ ملف `.env` متغيرات البيئة المحلية.
+## دور الدالة `init()` في التشغيل
+1. نفذ الأمر `npm run build` لتجهيز النسخة.
+> يمثل الملف `src/app.ts` نقطة البداية الرئيسية للتطبيق.
+```
 
 ## Inline Technical Spans, URLs, and Code Blocks
 
